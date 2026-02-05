@@ -1,0 +1,7 @@
+{
+  "name": "IG Vibe Tracker & Event Explorer",
+  "description": "A sophisticated tool to track aesthetic business accounts, discover niche community events, and get AI-powered vibe recommendations using Gemini Search Grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

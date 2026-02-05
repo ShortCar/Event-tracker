@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibe Tracker | Yee-Ha!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Space+Grotesk:wght@300;400;700&family=Bungee&display=swap" rel="stylesheet">
+    <script type="importmap">
+    {
+      "imports": {
+        "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+        "react/": "https://esm.sh/react@^19.2.4/",
+        "react": "https://esm.sh/react@^19.2.4",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+      }
+    }
+    </script>
+    <style>
+      body {
+        font-family: 'Space Grotesk', sans-serif;
+        background-color: #8e9af5;
+      }
+      .font-retro { font-family: 'Alfa Slab One', cursive; }
+      .font-bungee { font-family: 'Bungee', cursive; }
+      
+      /* Retro Poster Frame Effect */
+      .poster-frame {
+        border: 4px double #fdfcf0;
+        outline: 2px solid #fdfcf0;
+        outline-offset: 4px;
+      }
+      
+      .star-corner::before { content: '★'; position: absolute; top: -10px; left: -10px; color: #fdfcf0; font-size: 20px; }
+      .star-corner::after { content: '★'; position: absolute; top: -10px; right: -10px; color: #fdfcf0; font-size: 20px; }
+    </style>
+</head>
+<body class="text-[#2b3a67] min-h-screen selection:bg-[#fdfcf0] selection:text-[#8e9af5]">
+    <div id="root"></div>
+</body>
+</html>
